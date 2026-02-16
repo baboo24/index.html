@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>BABOON 29</title>
+<style>
+/* ===== 29 COLORS ===== */
+:root {
+  --c1:#0B0B0F; --c2:#1A1026; --c3:#F2F2F2; --c4:#2A2A33; --c5:#3A3A44;
+  --c6:#001F54; --c7:#0A2540; --c8:#3D5A80; --c9:#606C38; --c10:#E8DFC8;
+  --c11:#556B2F; --c12:#8B5A2B; --c13:#9E2A2B; --c14:#C9A84A; --c15:#780000;
+  --c16:#5A189A; --c17:#240046; --c18:#7B2CBF; --c19:#B6FF00; --c20:#2ECC71;
+  --c21:#FFE66D; --c22:#ADB5BD; --c23:#6C757D; --c24:#FAFAFA; --c25:#000000;
+  --c26:#111111; --c27:#001845; --c28:#D4A5A5; --c29:#343A40;
+}
+
+/* ===== BASE ===== */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--c1);
+  color: var(--c3);
+}
+
+header {
+  background: var(--c2);
+  padding: 20px;
+  text-align: center;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+main {
+  padding: 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.card {
+  background: var(--c4);
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 10px 20px var(--c26);
+}
+
+title {
+  font-size: 22px;
+}
+
+.badge {
+  display: inline-block;
+  background: var(--c18);
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  margin-top: 6px;
+}
+
+.handmade {
+  margin-top: 10px;
+  font-size: 12px;
+  color: var(--c14);
+}
+
+.counter {
+  font-size: 12px;
+  color: var(--c22);
+  margin-top: 6px;
+}
+
+button {
+  margin-top: 15px;
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 16px;
+  background: var(--c19);
+  color: var(--c25);
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: var(--c21);
+}
+
+form {
+  display: none;
+  margin-top: 20px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  border: none;
+}
+
+footer {
+  text-align: center;
+  font-size: 12px;
+  color: var(--c23);
+  margin-top: 30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>BABOON 29</header>
+
+<main>
+  <div class="card">
+    <div class="title">Scary Baboon Doll</div>
+    <div>Handmade paper doll</div>
+
+    <!-- EXTRA 1 -->
+    <div class="badge">RARE</div>
+
+    <!-- EXTRA 2 -->
+    <div class="handmade">✋ MADE BY HAND</div>
+
+    <!-- EXTRA 3 -->
+    <div class="counter">12 people requested this</div>
+
+    <!-- EXTRA 4 -->
+    <button onclick="openForm()">REQUEST FREE</button>
+
+    <!-- REQUEST FORM -->
+    <form id="requestForm">
+      <input placeholder="Your Name" required />
+      <input placeholder="Class / Grade" />
+      <input placeholder="Pickup Location" />
+      <button type="button" onclick="submitForm()">SUBMIT</button>
+    </form>
+  </div>
+
+  <!-- EXTRA 5 -->
+  <footer>BABOON 29 — paper only. free forever.</footer>
+</main>
+
+<script>
+function openForm() {
+  document.getElementById("requestForm").style.display = "block";
+}
+
+function submitForm() {
+  alert("Request submitted!");
+}
+</script>
+
+</body>
+</html>
